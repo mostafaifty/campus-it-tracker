@@ -1,4 +1,4 @@
-﻿# RUET Campus IT Issue Tracker & Helpdesk Portal
+# RUET Campus IT Issue Tracker & Helpdesk Portal
 
 A defense-ready, enterprise-grade Campus IT Helpdesk & Infrastructure Issue Tracker built with **Laravel 12**, **MySQL**, and **Tailwind CSS**, designed specifically for engineering universities like Rajshahi University of Engineering & Technology (RUET).
 
